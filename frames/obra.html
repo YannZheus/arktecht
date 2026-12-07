@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080, height=1350">
+<title>ArkTecht · Do traço à obra</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=JetBrains+Mono:wght@400;500&display=swap">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<style>
+/* Composição HyperFrames · 1080×1350 · 12 s · prancha que vira marca */
+:root{--carvao:#0F0F0E;--lima:#CAFE00;--papel:#F3F1EC;--cinza:#8f8b83}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1350px;overflow:hidden;background:var(--carvao)}
+#root{position:relative;width:1080px;height:1350px;font-family:Archivo,Arial,sans-serif;color:var(--papel);overflow:hidden}
+.clip{position:absolute;inset:0}
+#grade{background-image:linear-gradient(rgba(202,254,0,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(202,254,0,.07) 1px,transparent 1px),linear-gradient(rgba(243,241,236,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(243,241,236,.035) 1px,transparent 1px);background-size:180px 180px,180px 180px,36px 36px,36px 36px;background-position:-1px -1px}
+svg{position:absolute;inset:0;width:1080px;height:1350px;overflow:visible}
+.tr{fill:none;stroke:var(--lima);stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.fino{stroke-width:1.5;stroke:rgba(243,241,236,.55)}
+.mono{font-family:'JetBrains Mono',monospace;font-size:22px;letter-spacing:.12em;fill:var(--cinza)}
+#marca-nome.clip{inset:auto 0 auto 0;left:0;right:0;top:820px;text-align:center;font-weight:700;font-stretch:125%;font-size:132px;letter-spacing:-.01em;line-height:1}
+#lema.clip{inset:auto 0 auto 0;left:0;right:0;top:990px;text-align:center;font-size:44px;font-weight:500;font-stretch:105%;color:var(--papel);line-height:1.2}
+#lema b{color:var(--lima);font-weight:600}
+#carimbo.clip{inset:auto 60px 56px auto;right:60px;bottom:56px;display:grid;grid-template-columns:auto auto;border:1.5px solid rgba(243,241,236,.3);font-family:'JetBrains Mono',monospace;font-size:20px;color:var(--cinza)}
+#carimbo span{padding:10px 16px;border:0.75px solid rgba(243,241,236,.2)}
+#carimbo b{color:var(--lima);font-weight:500}
+#topo.clip{inset:auto;left:60px;top:56px;font-family:'JetBrains Mono',monospace;font-size:22px;letter-spacing:.14em;color:var(--cinza)}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="12" data-width="1080" data-height="1350">
+
+  <div id="grade" class="clip" data-start="0" data-duration="12" data-track-index="0"></div>
+
+  <!-- 1 · planta baixa -->
+  <svg id="planta" class="clip" data-start="0" data-duration="12" data-track-index="1" viewBox="0 0 1080 1350">
+    <g transform="translate(140 300)">
+      <path class="tr d" pathLength="1" d="M0 0H800V520H0Z"/>
+      <path class="tr d" pathLength="1" d="M330 0V300H0"/>
+      <path class="tr d" pathLength="1" d="M520 520V260H800"/>
+      <path class="tr d" pathLength="1" d="M330 380V520"/>
+      <path class="tr fino d" pathLength="1" d="M330 300A80 80 0 0 1 410 380"/>
+      <path class="tr fino d" pathLength="1" d="M520 260A70 70 0 0 0 590 190"/>
+      <path class="tr fino d" pathLength="1" d="M90 520V560M260 520V560M600 0V-40M760 0V-40"/>
+      <path class="tr fino d" pathLength="1" d="M0 -90H800M0 -110V-70M800 -110V-70"/>
+      <path class="tr fino d" pathLength="1" d="M-90 0V520M-110 0H-70M-110 520H-70"/>
+      <text class="mono" x="400" y="-108" text-anchor="middle">16,00</text>
+      <text class="mono" x="-112" y="270" text-anchor="middle" transform="rotate(-90 -112 270)">10,40</text>
+      <text class="mono" x="165" y="160" text-anchor="middle">ESTAR</text>
+      <text class="mono" x="660" y="140" text-anchor="middle">COZINHA</text>
+      <text class="mono" x="420" y="460" text-anchor="middle">SUÍTE</text>
+    </g>
+  </svg>
+
+  <!-- 2 · fachada com brises (as lâminas são o símbolo) -->
+  <svg id="fachada" class="clip" data-start="0" data-duration="12" data-track-index="2" viewBox="0 0 1080 1350">
+    <g transform="translate(110 380)">
+      <path class="tr f" pathLength="1" d="M-40 600H900"/>
+      <path class="tr f" pathLength="1" d="M60 300H800V330H60Z"/>
+      <path class="tr f" pathLength="1" d="M40 0H820V30H40Z"/>
+      <path class="tr f" pathLength="1" d="M60 30V300M800 30V300"/>
+      <path class="tr f" pathLength="1" d="M140 330V600M380 330V600M560 330V600M720 330V600"/>
+      <path class="tr fino f" pathLength="1" d="M200 360H520V600H200Z M280 360V600M360 360V600M440 360V600"/>
+    </g>
+  </svg>
+  <svg id="asa" class="clip" data-start="0" data-duration="12" data-track-index="3" viewBox="0 0 1080 1350">
+    <g id="asa-g" transform="translate(165 415) scale(5.7 2.6)">
+      <path d="M6.03 37.71 C6.97 37.29 9.04 36.34 11.65 35.2 C14.26 34.06 18.35 32.25 21.69 30.85 C25.03 29.45 28.36 28.1 31.68 26.8 C35.01 25.5 38.33 24.25 41.64 23.05 C44.95 21.85 48.26 20.7 51.56 19.6 C54.86 18.5 58.16 17.45 61.45 16.45 C64.74 15.45 68.02 14.51 71.29 13.61 C74.56 12.71 77.83 11.86 81.08 11.06 C84.33 10.26 87.58 9.51 90.81 8.81 C94.04 8.11 97.27 7.45 100.47 6.84 C103.67 6.23 106.87 5.67 110.04 5.16 C113.22 4.65 116.55 4.15 119.52 3.75 C122.49 3.35 126.46 2.91 127.85 2.74 L127.86 2.35 C126.64 2.2 123.02 1.7 120.55 1.43 C118.08 1.16 115.77 0.93 113.07 0.73 C110.37 0.53 107.29 0.33 104.35 0.21 C101.41 0.09 98.25 0.02 95.45 0 C92.65 -0.02 90.38 0.01 87.52 0.1 C84.66 0.19 81.41 0.33 78.32 0.53 C75.23 0.73 72.13 1 69 1.33 C65.87 1.66 62.71 2.05 59.55 2.51 C56.38 2.97 53.2 3.5 50.01 4.1 C46.82 4.7 43.41 5.41 40.4 6.1 C37.39 6.79 34.77 7.46 31.95 8.22 C29.13 8.99 26.1 9.88 23.47 10.69 C20.84 11.5 18.41 12.33 16.19 13.1 C13.97 13.87 12.15 14.54 10.14 15.32 C8.13 16.09 5.8 17.05 4.11 17.75 C2.42 18.45 0.69 19.24 0 19.54 L0.85 22.87 L2.99 30.76 L5.12 38.13Z"/><path d="M12.4 59.19 C13.7 58.59 17.46 56.84 20.21 55.61 C22.96 54.38 26 53.02 28.88 51.79 C31.76 50.56 34.46 49.42 37.47 48.22 C40.48 47.02 43.79 45.73 46.93 44.57 C50.07 43.41 53.2 42.3 56.31 41.25 C59.43 40.2 62.53 39.2 65.62 38.25 C68.71 37.3 71.78 36.41 74.85 35.57 C77.91 34.73 80.97 33.94 84.01 33.2 C87.05 32.46 90.07 31.78 93.08 31.14 C96.09 30.5 99.08 29.92 102.06 29.38 C105.04 28.84 108.87 28.24 110.94 27.91 C113.01 27.58 113.88 27.48 114.47 27.4 L114.47 27.02 C113.28 26.88 109.75 26.4 107.34 26.16 C104.93 25.92 102.5 25.72 100.03 25.56 C97.56 25.4 95.07 25.28 92.55 25.22 C90.03 25.16 87.48 25.14 84.91 25.17 C82.34 25.2 79.75 25.28 77.13 25.41 C74.51 25.54 71.86 25.73 69.2 25.97 C66.54 26.21 63.86 26.51 61.16 26.87 C58.46 27.23 55.73 27.63 53 28.11 C50.27 28.59 47.52 29.12 44.75 29.72 C41.98 30.32 39.2 30.98 36.41 31.72 C33.62 32.45 30.82 33.26 28.02 34.13 C25.22 35.01 22.41 35.95 19.6 36.97 C16.79 37.99 13.36 39.37 11.16 40.27 C8.96 41.17 7.18 42.01 6.39 42.36 L6.87 43.91 L9.39 51.8 L11.97 59.4Z"/><path d="M20.01 80.06 C21.05 79.5 24.21 77.8 26.28 76.7 C28.35 75.61 30.4 74.53 32.44 73.49 C34.48 72.45 36.49 71.43 38.5 70.45 C40.51 69.47 42.51 68.52 44.49 67.59 C46.48 66.67 48.45 65.77 50.41 64.9 C52.37 64.04 54.33 63.21 56.27 62.4 C58.21 61.59 60.14 60.81 62.07 60.06 C64 59.31 65.92 58.59 67.83 57.9 C69.74 57.21 71.65 56.54 73.55 55.9 C75.45 55.26 77.33 54.65 79.22 54.06 C81.11 53.47 82.99 52.91 84.86 52.38 C86.73 51.85 88.59 51.34 90.45 50.86 C92.31 50.38 94.84 49.76 96 49.48 C97.16 49.2 97.15 49.21 97.38 49.16 L97.36 48.77 C96.53 48.71 94.05 48.49 92.36 48.39 C90.67 48.29 88.97 48.21 87.25 48.16 C85.53 48.11 83.78 48.1 82.03 48.11 C80.28 48.12 78.51 48.16 76.72 48.24 C74.93 48.32 73.12 48.43 71.3 48.57 C69.48 48.71 67.64 48.89 65.79 49.1 C63.94 49.31 62.07 49.56 60.19 49.84 C58.31 50.12 56.41 50.45 54.5 50.81 C52.59 51.17 50.67 51.58 48.74 52.02 C46.81 52.47 44.86 52.95 42.91 53.48 C40.96 54.01 38.99 54.58 37.02 55.2 C35.05 55.82 33.07 56.49 31.08 57.2 C29.09 57.91 27.09 58.67 25.09 59.48 C23.09 60.29 20.97 61.22 19.09 62.08 C17.21 62.94 14.7 64.2 13.82 64.62 L13.93 64.95 L16.85 72.84 L19.71 80.22Z"/><path d="M28.38 99.72 C29.27 99.02 31.96 96.88 33.7 95.52 C35.44 94.16 37.15 92.83 38.84 91.55 C40.53 90.27 42.18 89.02 43.83 87.82 C45.48 86.62 47.11 85.46 48.73 84.33 C50.35 83.2 51.95 82.11 53.54 81.06 C55.13 80.01 56.72 79 58.3 78.02 C59.88 77.04 61.46 76.09 63.03 75.18 C64.6 74.27 66.16 73.39 67.72 72.54 C69.28 71.69 70.93 70.83 72.41 70.07 C73.89 69.31 75.92 68.34 76.62 68 L76.52 67.63 C75.64 67.69 73.04 67.81 71.27 67.97 C69.5 68.13 67.69 68.34 65.87 68.61 C64.05 68.88 62.21 69.19 60.34 69.57 C58.47 69.95 56.58 70.39 54.67 70.89 C52.76 71.39 50.82 71.95 48.87 72.58 C46.92 73.21 44.95 73.91 42.96 74.69 C40.98 75.47 38.98 76.32 36.96 77.25 C34.95 78.18 32.91 79.19 30.87 80.29 C28.83 81.39 26.23 82.95 24.74 83.85 C23.25 84.75 22.38 85.38 21.91 85.68 L22.04 85.99 L24.23 91.25 L26.49 96.51 L28.02 100Z"/>
+    </g>
+  </svg>
+
+  <div id="marca-nome" class="clip" data-start="0" data-duration="12" data-track-index="4">ArkTecht</div>
+  <div id="lema" class="clip" data-start="0" data-duration="12" data-track-index="5">Cada etapa do seu projeto,<br><b>num lugar só.</b></div>
+  <div id="topo" class="clip" data-start="0" data-duration="12" data-track-index="6">PRANCHA 00 · DO TRAÇO À OBRA</div>
+  <div id="carimbo" class="clip" data-start="0" data-duration="12" data-track-index="7"><span><b>ArkTecht</b></span><span>Versão 1</span><span>Esc. 1:100</span><span>Code Nine</span></div>
+</div>
+<script>
+{
+  window.__timelines = window.__timelines || {};
+  const tl = gsap.timeline({ paused: true });
+  const D = document.querySelectorAll('#planta .d');
+  const F = document.querySelectorAll('#fachada .f');
+  const L = document.querySelectorAll('#asa path');
+  const txt = document.querySelectorAll('#planta text');
+  gsap.set([...D, ...F], { strokeDasharray: 1, strokeDashoffset: 1 });
+  gsap.set(txt, { opacity: 0 });
+  gsap.set('#fachada', { opacity: 1 });
+  gsap.set(L, { scaleX: 0, transformOrigin: '0% 50%', fill: 'transparent', stroke: '#CAFE00', strokeWidth: 0.5 });
+  gsap.set('#asa-g', { attr: { transform: 'translate(165 415) scale(5.7 2.6)' } });
+  gsap.set('#marca-nome', { clipPath: 'inset(0 100% 0 0)' });
+  gsap.set('#lema', { opacity: 0, y: 30 });
+  gsap.set(['#topo', '#carimbo'], { opacity: 0 });
+
+  tl.to('#grade', { opacity: 1, duration: 0.6 }, 0)
+    .fromTo('#grade', { opacity: 0, scale: 1.08 }, { opacity: 1, scale: 1, duration: 1.4, ease: 'power2.out' }, 0)
+    .to(['#topo', '#carimbo'], { opacity: 1, duration: 0.6 }, 0.3)
+    .to(D, { strokeDashoffset: 0, duration: 0.9, ease: 'power2.inOut', stagger: 0.16 }, 0.4)
+    .to(txt, { opacity: 1, duration: 0.4, stagger: 0.08 }, 1.6)
+    // a planta sobe e vira fachada
+    .to('#planta', { opacity: 0, y: -60, scale: 0.94, duration: 0.8, ease: 'power2.in', transformOrigin: '50% 40%' }, 3.6)
+    .to(F, { strokeDashoffset: 0, duration: 0.8, ease: 'power2.inOut', stagger: 0.12 }, 3.9)
+    // brises entram na fachada, lâmina a lâmina
+    .to(L, { scaleX: 1, duration: 0.7, ease: 'power3.out', stagger: 0.14 }, 5.0)
+    .to(L, { fill: '#CAFE00', strokeWidth: 0, duration: 0.5, stagger: 0.1 }, 5.8)
+    // a fachada sai, as lâminas viram a asa
+    .to('#fachada', { opacity: 0, duration: 0.6 }, 6.6)
+    .to('#asa-g', { attr: { transform: 'translate(412 470) scale(2 2)' }, duration: 1.2, ease: 'power3.inOut' }, 6.7)
+    .to('#marca-nome', { clipPath: 'inset(0 0% 0 0)', duration: 0.9, ease: 'power3.out' }, 7.8)
+    .to('#lema', { opacity: 1, y: 0, duration: 0.8, ease: 'power2.out' }, 8.6)
+    // fecha para o loop
+    .to(['#asa', '#marca-nome', '#lema', '#topo', '#carimbo'], { opacity: 0, duration: 0.7 }, 11.1)
+    .to('#grade', { opacity: 0.6, duration: 0.7 }, 11.1)
+    .set({}, {}, 12);
+
+  window.__timelines['main'] = tl;
+  tl.seek(0);
+
+  // Fora do player do HyperFrames, a composição toca sozinha em loop.
+  let host = null;
+  try { const f = window.frameElement; host = f && f.getRootNode && f.getRootNode().host; } catch (e) {}
+  if (!host || host.tagName !== 'HYPERFRAMES-PLAYER') { setTimeout(() => { tl.repeat(-1); tl.play(0); }, 300); }
+}
+</script>
+</body>
+</html>
